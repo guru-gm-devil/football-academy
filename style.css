@@ -1,0 +1,210 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #010a18;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 40px;
+  background: #0a0a0b;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+}
+
+.navbar a.active {
+  color: #22c55e;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg,#065f46,#16a34a);
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.btn-primary {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #22c55e;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+/* Features */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+  padding: 40px;
+}
+
+.features .card {
+  background: #121a27;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Programs */
+.programs-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #065f46;
+}
+
+.program-list {
+  padding: 40px;
+}
+
+.program-item {
+  background: #0a0a0b;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-left: 4px solid #22c55e;
+}
+
+/* Coaches */
+.coaches-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #0f172a;
+}
+
+.coach-list {
+  display: grid;
+  gap: 20px;
+  padding: 40px;
+}
+
+.coach-card {
+  background: #121a27;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+/* Back link */
+.back {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.back a {
+  color: #22c55e;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 18px;
+  background: #020617;
+  margin-top: 40px;
+}
+/* Forms */
+.form-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 20px;
+}
+
+.form-box {
+  background: #121a27;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border: none;
+  border-radius: 6px;
+}
+
+.form-box button {
+  width: 100%;
+  padding: 12px;
+  background: #22c55e;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form-box a {
+  color: #22c55e;
+  text-decoration: none;
+}
+
+/* Training */
+.training-section {
+  padding: 60px 30px;
+}
+
+.training-card {
+  background: #121a27;
+  padding: 20px;
+  border-left: 5px solid #22c55e;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+/* Navbar button */
+.btn-nav {
+  background: #22c55e;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: black !important;
+}
+/* Enquiry Hero */
+.enquiry-hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #14532d, #22c55e);
+}
+
+.enquiry-hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.enquiry-hero p {
+  opacity: 0.9;
+}
+
+/* Select dropdown */
+.form-box select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border: none;
+  border-radius: 6px;
+}
